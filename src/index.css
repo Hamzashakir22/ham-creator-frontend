@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Barrio&family=Knewave&family=Meow+Script&family=Prata&display=swap');
+@import "tailwindcss";
+
+* {
+  font-family: poppins;
+}
+
+body {
+  margin: 0%;
+  padding: 0%;
+}
+
+#prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
